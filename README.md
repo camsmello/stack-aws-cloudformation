@@ -1,4 +1,4 @@
-# ☁️ AWS CloudFormation  
+# Implementando sua Primeira Stack com AWS CloudFormation
 
 ![AWS](https://img.shields.io/badge/AWS-CloudFormation-orange?style=for-the-badge&logo=amazonaws)  
 ![IaC](https://img.shields.io/badge/IaC-Infrastructure%20as%20Code-blue?style=for-the-badge)  
@@ -20,12 +20,12 @@ Bootcamp Code Girls 2025
 
 ---
 
-## 📌 O que é  
+## O que é? 📌
 O **AWS CloudFormation** é um serviço de *Infraestrutura como Código (IaC)* que permite automatizar a criação, configuração e gerenciamento de recursos na AWS por meio de **templates** escritos em **JSON** ou **YAML**.  
 
 ---
 
-## 🚀 Principais características  
+## Principais características: 🚀
 - **Automação:** provisiona recursos de forma padronizada e repetível.  
 - **Templates reutilizáveis:** podemos utilizá-los quantas vezes quisermos.  
 - **Pagamento:** você paga apenas pelos recursos (stacks) criados, não pelo uso do CloudFormation em si.  
@@ -34,13 +34,13 @@ O **AWS CloudFormation** é um serviço de *Infraestrutura como Código (IaC)* q
 
 ---
 
-## 📦 Conceito de Stack  
+## Conceito de Stack: 📦
 - Uma **Stack** é o conjunto de recursos criados e gerenciados a partir de um template no CloudFormation.  
 - Cada stack pode ser **atualizada**, **replicada** ou **removida** conforme necessário.  
 
 ---
 
-## 🛠️ Fluxo para criar uma Stack pelo Console  
+## Fluxo para criar uma Stack pelo Console: 🛠️
 1. Acesse: **Console > CloudFormation > Stacks > Create stack**  
 2. Selecione o template:  
    - *Prepare template*  
@@ -56,7 +56,7 @@ O **AWS CloudFormation** é um serviço de *Infraestrutura como Código (IaC)* q
 
 ---
 
-🔗 Fontes:
+Fontes: 🔗
 
 [Documentação oficial do AWS CloudFormation](https://docs.aws.amazon.com/pt_br/AWSCloudFormation/latest/UserGuide/Welcome.html)
 <br>
