@@ -64,6 +64,6 @@ Fontes: 🔗
 
 ---
 
-✍️ Anotação Pessoal:
+Anotação Pessoal:
 
 Este repositório foi criado como parte do bootcamp Code Girls da DIO, servindo como material de apoio para meus estudos e futuras implementações em AWS CloudFormation. ☁️🚀
